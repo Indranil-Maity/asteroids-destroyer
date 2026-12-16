@@ -45,7 +45,7 @@ def main():
             for shot in shots:
                 if shot.collides_with(astr):
                     shot.kill()
-                    astr.kill()
+                    astr.split()
                     break;
         pygame.display.flip()
         dt = clock.tick(60) / 1000
